@@ -1,0 +1,14 @@
+﻿@if (TempData["successdata"] != null)
+{
+    <h3 style="color:forestgreen">
+        @TempData["successdata"]
+
+    </h3>
+}
+@if (TempData["errordata"] != null)
+{
+    <h3 style="color:red">
+        @TempData["errordata"]
+
+    </h3>
+}

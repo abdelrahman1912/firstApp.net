@@ -1,0 +1,53 @@
+﻿@model testcoreapp.Models.Employee
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+@{
+    ViewData["Title"] = "Create";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+}
+
+<h1>Create</h1>
+
+<h4>Employee</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="empName" class="control-label"></label>
+                <input asp-for="empName" class="form-control" />
+                <span asp-validation-for="empName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="empphone" class="control-label"></label>
+                <input asp-for="empphone" class="form-control" />
+                <span asp-validation-for="empphone" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="empEmail" class="control-label"></label>
+                <input asp-for="empEmail" class="form-control" />
+                <span asp-validation-for="empEmail" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="empsalary" class="control-label"></label>
+                <input asp-for="empsalary" class="form-control" />
+                <span asp-validation-for="empsalary" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="empage" class="control-label"></label>
+                <input asp-for="empage" class="form-control" />
+                <span asp-validation-for="empage" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
